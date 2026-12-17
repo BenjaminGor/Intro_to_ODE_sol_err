@@ -2,7 +2,7 @@
 
 This is the repository for hosting the [sample chapters](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/blob/main/sample_chapters.pdf), [solution manual](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/blob/main/ODE_solution_manual.pdf), and [errata](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/blob/main/errata.pdf) for the book <i>Introduction to Ordinary Differential Equations with Scientific Applications</i> by Benjamin C. L. Loi.
 
-Now also with [extra problem sets](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/tree/main/extra_problems) and [teaching slides](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/tree/main/ref_teaching_slides) that can be used along, freely. (Rolling out gradually)
+Now also with [extra problem sets](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/tree/main/extra_problems) and [teaching slides](https://github.com/BenjaminGor/Intro_to_ODE_sol_err/tree/main/ref_teaching_slides) that can be used along, freely. (Rolling out gradually, answers are provided to instructors upon request.)
 
 Please report any possible typos or problems by opening an issue!
 

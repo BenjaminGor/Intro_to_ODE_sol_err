@@ -68,4 +68,4 @@ Instructors may request a free inspection e-copy by sending an email to chl.math
 
 <h2>Cite this Work</h2>
 
-Loi, C. L. Introduction to Ordinary Differential Equations with Scientific Applications. 2026. ISBN: 9784991508004.
+Loi, C. L. Introduction to Ordinary Differential Equations with Scientific Applications. 2026. ISBN: 9784991508011.
